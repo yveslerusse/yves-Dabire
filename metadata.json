@@ -1,0 +1,6 @@
+{
+  "name": "ChimieLab",
+  "description": "Application Android de recherche d'éléments chimiques et d'équilibrage de réactions chimiques avec des équations équilibrées intégrées.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
